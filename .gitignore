@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+.Spotlight-V100
+.Trashes
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backups
+*.backup
+*.bak
+*-backup.*
+
+# Local
+node_modules/
+.env
+.env.local
