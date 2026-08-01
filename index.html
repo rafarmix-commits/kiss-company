@@ -68,7 +68,8 @@ body::after{content:"";position:fixed;inset:0;z-index:87;pointer-events:none;
 .intro.go .tag{opacity:1}
 
 /* ====== NAV ====== */
-nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px var(--pad);transition:padding .4s var(--ease),background .4s,border-color .4s;border-bottom:1px solid transparent}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px var(--pad);transition:padding .4s var(--ease),background .4s,border-color .4s;border-bottom:1px solid transparent;pointer-events:none}
+nav a,nav button{pointer-events:auto}
 nav.scrolled{padding:11px var(--pad);background:rgba(6,8,6,.72);backdrop-filter:blur(22px) saturate(1.4);border-color:var(--line)}
 .brand{display:flex;align-items:center;gap:11px;font-family:var(--disp);font-size:24px;letter-spacing:2px;color:var(--paper)}
 .brand .lg{height:32px;width:auto;filter:drop-shadow(0 0 8px rgba(198,255,58,.85))}
